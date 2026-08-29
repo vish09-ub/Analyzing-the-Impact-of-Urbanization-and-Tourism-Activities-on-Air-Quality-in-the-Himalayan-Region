@@ -1,5 +1,4 @@
 # Analyzing-the-Impact-of-Urbanization-and-Tourism-Activities-on-Air-Quality-in-the-Himalayan-Region
-# Analyzing the Impact of Urbanization and Tourism Activities on Air Quality in the Himalayan Region
 
 A machine learning and time-series study of PM2.5 pollution dynamics across seven Himalayan and northeastern Indian states, comparing five forecasting models and evaluating policy scenarios for pollution mitigation.
 
@@ -137,6 +136,4 @@ Even under the strictest modeled interventions, winter pollution is projected to
 6. Ministry of Environment, Forest and Climate Change, "National Ambient Air Quality Standards," Government of India, New Delhi, 2019.
 7. Q. Yang, X. Zhang, W. Dai, Y. Liu, "Transfer Learning in Machine Learning Research: A Survey," *Journal of Machine Learning Research*, vol. 26, no. 1, pp. 1–40, 2020.
 
----
 
-*Source document: Analyzing_the_Impact_of_Urbanization_and_Tourism_Activities_on_Air_Quality_in_the_Himalayan_Region.docx*
