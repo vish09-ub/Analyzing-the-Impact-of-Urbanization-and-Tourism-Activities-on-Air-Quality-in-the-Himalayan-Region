@@ -1,0 +1,2 @@
+# Analyzing-the-Impact-of-Urbanization-and-Tourism-Activities-on-Air-Quality-in-the-Himalayan-Region
+Conducted analysis on more than 241K+ records of CPCB air quality data across 21 stations using Python. Conducted preprocessing of the dataset along with feature engineering and exploratory data analysis, as well as modeling of Random Forest, XGBoost, LightGBM, Prophet, and SARIMA. XGBoost delivered an R² value of 0.755.
